@@ -39,3 +39,18 @@ https://drivendata.github.io/cookiecutter-data-science/
 - [Официальный сайт.](https://snakemake.github.io/) 
 - [Статья с описанием продукта.](https://f1000research.com/articles/10-33/v1)
 
+### DVC - Data Version Control
+- Статьи с пояснением принципов работы:
+    - https://habr.com/ru/company/raiffeisenbank/blog/461803/
+    - https://habr.com/ru/post/535274/ 
+- [Официальный сайт.](https://dvc.org/doc) 
+- Ключевые разработчики из ods.ai – https://ods.ai/projects/dvc 
+- Компания занимается разработкой инфраструктуры DS-проектов – https://iterative.ai/  
+
+### Сложные инструменты [MLOps](https://en.m.wikipedia.org/wiki/MLOps)
+- [Apache AirFlow.](https://habr.com/ru/company/vk/blog/339392/)
+- [MLflow.](https://habr.com/ru/company/X5Tech/blog/593263/)
+
+
+
+
