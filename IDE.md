@@ -30,5 +30,12 @@
 Для больших проектов используют технику, которая комбинирует классы и функции Питона и код в ноутбуках:
 https://blog.godatadriven.com/write-less-terrible-notebook-code 
 
+### Библиотека cookiecutter
 Библиотека cookiecutter позволяет создавать шаблоны проектов, предназначенных для анализа данных:
 https://drivendata.github.io/cookiecutter-data-science/
+
+### Snakemake
+- Система сборки Data Science – проектов.
+- [Официальный сайт.](https://snakemake.github.io/) 
+- [Статья с описанием продукта.](https://f1000research.com/articles/10-33/v1)
+
