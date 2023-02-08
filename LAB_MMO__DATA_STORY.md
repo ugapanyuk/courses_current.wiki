@@ -15,7 +15,7 @@
   - [Data Storytelling: Best Practices and Visualization Tips To Create Remarkable Reports](https://ladder.io/blog/data-storytelling)
   - [The Ultimate Guide: Data Visualization vs. Storytelling with Data](https://blog.presentation-company.com/data-visualization-vs.-data-storytelling-whats-the-difference)
 
-Рекомендуемые инструментальные средства можно посмотреть [здесь](https://github.com/ugapanyuk/ml_course_2022/wiki/IDE).
+Рекомендуемые инструментальные средства можно посмотреть [здесь](https://github.com/ugapanyuk/courses_current/wiki/IDE).
 
 ### Требования к отчету:
 Отчет по лабораторной работе должен содержать:
@@ -29,7 +29,7 @@
 
 ### Задание:
 
-* Выбрать набор данных (датасет). Вы можете найти список свободно распространяемых датасетов [здесь.](https://github.com/ugapanyuk/ml_course_2022/wiki/DSLIST) 
+* Выбрать набор данных (датасет). Вы можете найти список свободно распространяемых датасетов [здесь.](https://github.com/ugapanyuk/courses_current/wiki/DSLIST) 
 
 Для лабораторных работ не рекомендуется выбирать датасеты очень большого размера.
 
@@ -42,4 +42,4 @@
 
 * Сформировать отчет и разместить его в своем репозитории на github.
 
-Средства и способы визуализации данных можно посмотреть [здесь.](https://github.com/ugapanyuk/ml_course_2022/wiki/VISUAL)
+Средства и способы визуализации данных можно посмотреть [здесь.](https://github.com/ugapanyuk/courses_current/wiki/VISUAL)
