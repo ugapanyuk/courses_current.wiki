@@ -13,7 +13,7 @@
     * [Наборы данных.](https://github.com/ugapanyuk/courses_current/wiki/DSLIST)
     * [Пример разведочного анализа данных.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/eda/eda_visualization.ipynb)
 
-2. [Искусственный интеллект, анализ данных и машинное обучение](https://github.com/ugapanyuk/courses_current/blob/main/pres/common/ml_ai.pdf)
+2. [Искусственный интеллект, анализ данных и машинное обучение.](https://github.com/ugapanyuk/courses_current/blob/main/pres/common/ml_ai.pdf)
 
 ## Лабораторные работы:
 
