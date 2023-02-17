@@ -15,4 +15,6 @@
 
 ## Пример практического задания:
 
-1. [Разведочный анализ данных. Исследование и визуализация данных.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO__EDA_VISUALIZATION)
+- [Типовой проект по машинному обучению (описание).](https://github.com/ugapanyuk/courses_current/wiki/TYPICAL_PROJECT)
+- [Типовой проект по машинному обучению (пример).](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ml_project_example/project_classification_regression.ipynb)
+
