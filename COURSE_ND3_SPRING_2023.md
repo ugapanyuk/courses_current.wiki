@@ -13,6 +13,14 @@
 
 2. [Искусственный интеллект, анализ данных и машинное обучение.](https://github.com/ugapanyuk/courses_current/blob/main/pres/common/ml_ai.pdf)
 
+1. Библиотеки обработки данных для языка Python:
+    * [Презентация.](https://github.com/ugapanyuk/courses_current/blob/main/pres/tmo/data_libs_lect.pdf)
+    * [Введение в библиотеку Numpy.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/pandas/numpy_tutorial.ipynb)
+    * [Введение в библиотеку SciPy.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/pandas/scipy_tutorial.ipynb)
+    * [Введение в библиотеку Pandas.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/pandas/pandas_tutorial.ipynb)
+    * [Введение в библиотеку PandaSQL.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/pandas/pandasql_tutorial.ipynb)
+
+
 ## Пример практического задания:
 
 - [Типовой проект по машинному обучению (описание).](https://github.com/ugapanyuk/courses_current/wiki/TYPICAL_PROJECT)
