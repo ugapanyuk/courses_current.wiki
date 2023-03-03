@@ -7,7 +7,7 @@
 ### Конспекты лекций:
 
 1. Вводная лекция:
-    * [Структура курса.](https://github.com/ugapanyuk/courses_current/blob/main/pres/mmo/mmo_intro.pdf) 
+    * [Структура курса.](https://github.com/ugapanyuk/courses_current/tree/main/pres/mmo/mmo_intro.pdf) 
     * [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/courses_current/wiki/IDE) 
     * [Средства и способы визуализации данных.](https://github.com/ugapanyuk/courses_current/wiki/VISUAL)
     * [Наборы данных.](https://github.com/ugapanyuk/courses_current/wiki/DSLIST)
@@ -15,6 +15,24 @@
 
 2. [Искусственный интеллект, анализ данных и машинное обучение.](https://github.com/ugapanyuk/courses_current/blob/main/pres/common/ml_ai.pdf)
 
+1. Методы работы с признаками:
+    - [Методы работы с признаками, презентация.](https://github.com/ugapanyuk/courses_current/tree/main/pres/mmo_features.pdf)
+    - [Устранение пропусков в данных.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/missing.ipynb)
+    - [Кодирование категориальных признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/categorical.ipynb)
+1. Лекция 4:
+    - [Нормализация числовых признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/normalization.ipynb)
+    - [Обработка выбросов.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/outliers.ipynb)
+1. Лекция 5:
+    - [Масштабирование признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/scaling.ipynb)
+    - [Особенности формирования признаков для данных различных типов.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/features_datatypes.ipynb)
+
+1. Лекции 6-7:
+    - [Отбор признаков (Feature selection).](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/selection.ipynb)
+    - [Работа с дисбалансированными выборками.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/imbalanced/imbalanced.ipynb)
+    - [Оптимизация гиперпараметров и автоматическое машинное обучение.](https://github.com/ugapanyuk/courses_current/tree/main/pres/mmo_automl.pdf)
+
 ## Лабораторные работы:
 
 1. [Создание "истории о данных".](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__DATA_STORY)
+1. [Обработка признаков, часть 1.](https://github.com/ugapanyuk/ml_course_2022/wiki/LAB_MMO__FEATURES)
+1. [Обработка признаков, часть 2.](https://github.com/ugapanyuk/ml_course_2022/wiki/LAB_MMO__FEATURES_2)
