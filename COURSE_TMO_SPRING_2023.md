@@ -33,7 +33,8 @@
 
 ## НИРС:
 - [Типовое задание на НИРС.](https://github.com/ugapanyuk/courses_current/wiki/TMO_NIRS)
-- [Опорный пример для выполнения НИРС.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ml_project_example/project_classification_regression.ipynb)
+    - [Опорный пример для выполнения типового НИРС.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ml_project_example/project_classification_regression.ipynb)
+- [Нетиповой вариант НИРС: Программная платформа обработки метаграфов.](https://github.com/ugapanyuk/courses_current/blob/main/python/pdf/metagraph_project.pdf)
 
 ## Полезные ссылки:
 1. [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/courses_current/wiki/IDE)
