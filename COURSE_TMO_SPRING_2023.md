@@ -31,3 +31,10 @@
 1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO__MISSING)
 
 
+## НИРС:
+- [Типовое задание на НИРС.](https://github.com/ugapanyuk/courses_current/wiki/TMO_NIRS)
+- [Опорный пример для выполнения НИРС.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ml_project_example/project_classification_regression.ipynb)
+
+## Полезные ссылки:
+1. [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/courses_current/wiki/IDE)
+1. [Карта методов scikit-learn.](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
