@@ -51,7 +51,7 @@
 1. Модульное тестирование и фреймворк Flask
     * [Введение в модульное тестирование.](https://github.com/ugapanyuk/BKIT_2022/blob/master/pdf/bkit_test.pdf)
     * [Введение в разработку веб-приложений на Python с использованием веб-фреймворка Flask.](https://github.com/ugapanyuk/BKIT_2022/blob/master/pdf/bkit_flask.pdf)
-    * [Пример реализации сервиса на Flask.](/code/nums)
+    * [Пример реализации сервиса на Flask.](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/nums)
     * [Пример вызова сервиса на Flask.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/nums/run_num_service.ipynb)
 
 
