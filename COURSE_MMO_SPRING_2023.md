@@ -18,15 +18,13 @@
 1. Методы работы с признаками:
     - [Методы работы с признаками, презентация.](https://github.com/ugapanyuk/courses_current/tree/main/pres/mmo/features.pdf)
     - [Устранение пропусков в данных.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/missing.ipynb)
-    - [Кодирование категориальных признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/categorical.ipynb)
 1. Лекция 4:
+    - [Кодирование категориальных признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/categorical.ipynb)
     - [Нормализация числовых признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/normalization.ipynb)
-    - [Обработка выбросов.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/outliers.ipynb)
 1. Лекция 5:
+    - [Обработка выбросов.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/outliers.ipynb)
     - [Масштабирование признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/scaling.ipynb)
     - [Особенности формирования признаков для данных различных типов.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/features_datatypes.ipynb)
-
-1. Лекции 6-7:
     - [Отбор признаков (Feature selection).](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/selection.ipynb)
     - [Работа с дисбалансированными выборками.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/imbalanced/imbalanced.ipynb)
     - [Оптимизация гиперпараметров и автоматическое машинное обучение.](https://github.com/ugapanyuk/courses_current/tree/main/pres/mmo/automl.pdf)
