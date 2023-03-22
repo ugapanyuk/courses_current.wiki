@@ -24,6 +24,8 @@
 
 1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/missing/handling_missing_norm.ipynb)
 
+1. [Метод k-ближайших соседей.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/knn/knn.ipynb)
+
 ## Лабораторные работы:
 
 1. [Разведочный анализ данных. Исследование и визуализация данных.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO__EDA_VISUALIZATION)
