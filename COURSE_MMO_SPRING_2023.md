@@ -38,13 +38,16 @@
 1. [Создание "истории о данных".](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__DATA_STORY)
 1. [Обработка признаков, часть 1.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__FEATURES)
 1. [Обработка признаков, часть 2.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__FEATURES_2)
+1. Условие ЛР4 будет выложено позже.
+1. Условие ЛР5 будет выложено позже.
+1. Условие ЛР6 будет выложено позже.
 
 ## Домашнее задание:
-1. [Условия домашнего задания.](https://github.com/ugapanyuk/ml_course_2022/wiki/DZ_MMO)
+1. [Условия домашнего задания.](https://github.com/ugapanyuk/courses_current/wiki/DZ_MMO)
 
 ## Рубежные контроли:
-1. [Задания для РК №1.](https://github.com/ugapanyuk/ml_course_2022/wiki/MMO_RK_1)
-1. [Задания для РК №2.](https://github.com/ugapanyuk/ml_course_2022/wiki/MMO_RK_2)
+1. [Задания для РК №1.](https://github.com/ugapanyuk/courses_current/wiki/MMO_RK_1)
+1. [Задания для РК №2.](https://github.com/ugapanyuk/courses_current/wiki/MMO_RK_2)
 
 ## Полезные ссылки:
 1. [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/courses_current/wiki/IDE)
