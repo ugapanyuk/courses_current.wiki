@@ -38,12 +38,12 @@
     * Виртуальные окружения в анаконде:
         * [Документация.](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)
         * [Создание среды для ноутбуков.](https://stackoverflow.com/questions/58068818/how-to-use-jupyter-notebooks-in-a-conda-environment) Инструкция: 
-```
-conda create -n my-conda-env                               # creates new virtual env
-conda activate my-conda-env                                # activate environment in terminal
-conda install ipykernel                                    # install Python kernel in new conda env
-ipython kernel install --user --name=my-conda-env-kernel   # configure Jupyter to use Python kernel
-```
+        ```
+        conda create -n my-conda-env                               # creates new virtual env
+        conda activate my-conda-env                                # activate environment in terminal
+        conda install ipykernel                                    # install Python kernel in new conda env
+        ipython kernel install --user --name=my-conda-env-kernel   # configure Jupyter to use Python kernel
+        ```
 
         * [Устранение ошибки "CondaSSLError: OpenSSL appears to be unavailable on this machine."](https://www.youtube.com/watch?v=hfKAV6OYaKw)
 
