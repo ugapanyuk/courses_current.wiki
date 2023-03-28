@@ -44,6 +44,7 @@ conda activate my-conda-env                                # activate environmen
 conda install ipykernel                                    # install Python kernel in new conda env
 ipython kernel install --user --name=my-conda-env-kernel   # configure Jupyter to use Python kernel
 ```
+
         * [Устранение ошибки "CondaSSLError: OpenSSL appears to be unavailable on this machine."](https://www.youtube.com/watch?v=hfKAV6OYaKw)
 
 1. Коллекции:
