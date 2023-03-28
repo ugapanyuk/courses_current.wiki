@@ -46,6 +46,7 @@
         ```
 
         * [Устранение ошибки "CondaSSLError: OpenSSL appears to be unavailable on this machine."](https://www.youtube.com/watch?v=hfKAV6OYaKw)
+        * [Использование в Visual Studio Code](https://code.visualstudio.com/docs/datascience/jupyter-notebooks)
 
 1. Коллекции:
     * [Коллекции в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/types_collections/collections.ipynb)
