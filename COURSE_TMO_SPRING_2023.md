@@ -26,12 +26,57 @@
 
 1. [Метод k-ближайших соседей.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/knn/knn.ipynb)
 
+1. [Оценка качества моделей машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/metrics/metrics.ipynb)
+
+1. [Подбор гиперпараметров модели и кросс-валидация.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/crossval/crossval.ipynb)
+
+1. [Градиентный спуск и линейные модели машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/linear/linear.ipynb)
+
+1. [Метод опорных векторов.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/svm/svm.ipynb)
+
+1. [Деревья решений.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/trees/trees.ipynb)
+
+1. Ансамбли моделей машинного обучения. 
+    - [Бэггинг и случайный лес.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/bagging_forest.ipynb)
+    - [Бустинг.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/boosting.ipynb)
+    - [Cтекинг.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/stacking.ipynb)
+    - [Введение в нейронные сети.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/neural_networks.ipynb)
+    - [Метод группового учета аргументов (МГУА).](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/gmdh.ipynb)
+
+1. Создание веб-приложений для демонстрации моделей машинного обучения. AutoML.
+    - [Создание веб-приложений для демонстрации моделей машинного обучения.](https://github.com/ugapanyuk/ml_course_2022/blob/main/common/pres/web_libs_lect.pdf)
+        - [Пример для фреймворка streamlit](https://github.com/ugapanyuk/ml_streamlit_example_22)
+        - [Пример для фреймворка gradio](https://github.com/ugapanyuk/ml_gradio_example)
+        - [Пример для фреймворка dash](https://github.com/ugapanyuk/ml_dash_example)  
+    - [AutoML](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/automl.ipynb)
+
+1. [Обучение без учителя.](https://github.com/ugapanyuk/ml_course_2022/blob/main/tmo/pres/tmo_ml_ai.pdf) Методы [кластеризации](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/cluster/cluster.ipynb) и [снижения размерности.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/dims/dims.ipynb)
+
+1. [Введение в рекомендательные системы с использованием методов машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/recom/recom_tmo.ipynb)
+
+1. [Введение в анализ и прогнозирование временных рядов.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/timeseries/timeseries.ipynb)
+
 ## Лабораторные работы:
 
 1. [Разведочный анализ данных. Исследование и визуализация данных.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO__EDA_VISUALIZATION)
 
 1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO__MISSING)
 
+1. [Подготовка обучающей и тестовой выборки, кросс-валидация и подбор гиперпараметров на примере метода ближайших соседей.](https://github.com/ugapanyuk/ml_course_2022/wiki/LAB_TMO__KNN)
+
+1. [Линейные модели, SVM и деревья решений.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO_TREES)
+
+1. [Ансамбли моделей машинного обучения.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO_ENSEMBLES)
+
+1. Лабораторная работа №6 (по вариантам).
+    - Вы можете выбрать любой из трех приведенных вариантов лабораторной работы. Выполнение одного из трех вариантов обязательно. Выполнение дополнительных вариантов дает "+1" балл на экзамене.
+    - [Анализ и прогнозирование временного ряда.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO_TIMESERIES)
+    - [Методы обучения без учителя.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO_CLUSTER)
+    - [Создание веб-приложения для демонстрации моделей машинного обучения.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO_WEB)
+
+## Рубежные контроли:
+1. [Задания для РК №1.](https://github.com/ugapanyuk/courses_current/wiki/TMO_RK_1)
+1. [Задания для РК №2.](https://github.com/ugapanyuk/courses_current/wiki/TMO_RK_2)
 
 ## НИРС:
 - [Типовое задание на НИРС.](https://github.com/ugapanyuk/courses_current/wiki/TMO_NIRS)
