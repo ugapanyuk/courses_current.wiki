@@ -24,9 +24,9 @@
 
 - Варианты наборов данных приведены в следующем списке:
 
-1. https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_boston.html#sklearn.datasets.load_boston
 1. https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html#sklearn.datasets.load_iris
 1. https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_wine.html#sklearn.datasets.load_wine
+1. https://www.kaggle.com/datasets/altavish/boston-housing-dataset
 1. https://www.kaggle.com/carlolepelaars/toy-dataset
 1. https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset
 1. https://www.kaggle.com/mohansacharya/graduate-admissions (файл Admission_Predict.csv)
