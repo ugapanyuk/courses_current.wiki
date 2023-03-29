@@ -44,7 +44,7 @@
     - [Метод группового учета аргументов (МГУА).](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/gmdh.ipynb)
 
 1. Создание веб-приложений для демонстрации моделей машинного обучения. AutoML.
-    - [Создание веб-приложений для демонстрации моделей машинного обучения.](https://github.com/ugapanyuk/ml_course_2022/blob/main/common/pres/web_libs_lect.pdf)
+    - [Создание веб-приложений для демонстрации моделей машинного обучения.](https://github.com/ugapanyuk/courses_current/blob/main/pres/common/web_libs_lect.pdf)
         - [Пример для фреймворка streamlit](https://github.com/ugapanyuk/ml_streamlit_example_22)
         - [Пример для фреймворка gradio](https://github.com/ugapanyuk/ml_gradio_example)
         - [Пример для фреймворка dash](https://github.com/ugapanyuk/ml_dash_example)  
@@ -55,6 +55,13 @@
 1. [Введение в рекомендательные системы с использованием методов машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/recom/recom_tmo.ipynb)
 
 1. [Введение в анализ и прогнозирование временных рядов.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/timeseries/timeseries.ipynb)
+
+1. [Методы предобработки и векторизации текстов. Языковые модели.](https://github.com/ugapanyuk/courses_current/blob/main/pres/common/text_pre_vect.pdf)
+    - [Примеры предобработки текста.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/text/preprocess.ipynb)
+    - [Примеры работы с моделью "мешка слов".](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/text/bag_of_words.ipynb)
+    - [Примеры работы с векторными представлениями слов.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/text/embeddings.ipynb)
+
+1. [Наивный байесовский классификатор](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/nb/nb.ipynb)
 
 ## Лабораторные работы:
 
