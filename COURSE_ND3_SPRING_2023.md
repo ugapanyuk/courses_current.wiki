@@ -32,7 +32,10 @@
     * [Расширенные возможности объектно-ориентированного программирования в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/oop/oop_adv.ipynb)
     * [Встроенные типы данных в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/types_collections/built_in_types.ipynb)
 
-1. **Виртуальные окружения. Модули, пакеты:**
+1. Виртуальные окружения. Модули, пакеты:
+
+    * **Остался раздел по модулям и пакетам !!!**
+
     * [Презентация.](https://github.com/ugapanyuk/courses_current/blob/main/python/pdf/modules.pdf)
     * [Примеры кода.](https://github.com/ugapanyuk/courses_current/tree/main/python/code/lect2_code)
     * Виртуальные окружения в анаконде:
@@ -66,8 +69,11 @@
     * [Пример реализации сервиса на Flask.](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/nums)
     * [Пример вызова сервиса на Flask.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/nums/run_num_service.ipynb)
 
-
-
+1. Создание веб-приложений для демонстрации моделей машинного обучения. 
+    - [Создание веб-приложений для демонстрации моделей машинного обучения.](https://github.com/ugapanyuk/courses_current/blob/main/pres/common/web_libs_lect.pdf)
+        - [Пример для фреймворка streamlit](https://github.com/ugapanyuk/ml_streamlit_example_22)
+        - [Пример для фреймворка gradio](https://github.com/ugapanyuk/ml_gradio_example)
+        - [Пример для фреймворка dash](https://github.com/ugapanyuk/ml_dash_example)  
 
 
 ## Пример практического задания:
