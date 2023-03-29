@@ -32,9 +32,9 @@
 1. https://www.kaggle.com/mohansacharya/graduate-admissions (файл Admission_Predict.csv)
 1. https://www.kaggle.com/mohansacharya/graduate-admissions (файл Admission_Predict_Ver1.1.csv)
 1. https://www.kaggle.com/lava18/google-play-store-apps
-1. https://www.kaggle.com/rubenssjr/brasilian-houses-to-rent
+1. https://www.kaggle.com/rubenssjr/brasilian-houses-to-rent (файл houses_to_rent.csv)
+1. https://www.kaggle.com/rubenssjr/brasilian-houses-to-rent (файл houses_to_rent_v2.csv)
 1. https://www.kaggle.com/jessemostipak/hotel-booking-demand
-1. https://www.kaggle.com/karangadiya/fifa19
 1. https://www.kaggle.com/fivethirtyeight/fivethirtyeight-comic-characters-dataset (файл dc-wikia-data.csv)
 1. https://www.kaggle.com/fivethirtyeight/fivethirtyeight-comic-characters-dataset (файл marvel-wikia-data.csv)
 1. https://www.kaggle.com/noriuk/us-education-datasets-unification-project (файл states_all.csv)
