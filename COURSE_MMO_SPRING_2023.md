@@ -4,7 +4,7 @@
 
 ## Лекции:
 
-#### Видеотрансляции лекций планируется публиковать [на youtube](https://www.youtube.com/playlist?list=PL9vFTJYocFHpMPO2twwJC2Z47x2RWDZG_)  
+#### Видеотрансляции лекций планируется публиковать [на youtube.](https://www.youtube.com/playlist?list=PL9vFTJYocFHpMPO2twwJC2Z47x2RWDZG_)  
 _(Так как лекции записывались в аудитории, возможны паузы, нечеткий звук, отсутствие отдельных фрагментов видео.)_
 
 ### Конспекты лекций:
