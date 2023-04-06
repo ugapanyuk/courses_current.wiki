@@ -30,8 +30,6 @@ _(Так как лекции записывались в аудитории, в�
     - [Особенности формирования признаков для данных различных типов.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/features_datatypes.ipynb)
 1. Лекция 6:
     - [Отбор признаков (Feature selection).](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/selection.ipynb)
-    - [Оптимизация гиперпараметров и автоматическое машинное обучение.](https://github.com/ugapanyuk/courses_current/tree/main/pres/mmo/automl.pdf)
-
 1. Лекция 7:
     - [Работа с дисбалансированными выборками.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/imbalanced/imbalanced.ipynb)
 
