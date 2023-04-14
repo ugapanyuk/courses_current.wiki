@@ -33,6 +33,8 @@ _(Так как лекции записывались в аудитории, в�
 1. Лекция 7:
     - [Работа с дисбалансированными выборками.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/imbalanced/imbalanced.ipynb)
 
+1. Лекция 9. [Введение в обучение с подкреплением.](https://github.com/ugapanyuk/courses_current/blob/main/pres/mmo/reinforcement.pdf)
+
 
 ## Лабораторные работы:
 
