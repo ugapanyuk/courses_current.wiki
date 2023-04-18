@@ -34,8 +34,6 @@
 
 1. Виртуальные окружения. Модули, пакеты:
 
-    * **Остался раздел по модулям и пакетам !!!**
-
     * [Презентация.](https://github.com/ugapanyuk/courses_current/blob/main/python/pdf/modules.pdf)
     * [Примеры кода.](https://github.com/ugapanyuk/courses_current/tree/main/python/code/lect2_code)
     * Виртуальные окружения в анаконде:
@@ -56,6 +54,9 @@
 
 1. Функциональное программирование в Python:
     * [Функциональные возможности обработки коллекций.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/fp_collections.ipynb)
+
+    * **Начинаем с параметров функций !!!**
+
     * [Параметры функций. Использование args, и kwargs.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/args_kwargs.ipynb)
     * [Декораторы функций.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/decorators.ipynb)
     * [Итераторы и генераторы.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/iterators_generators.ipynb)
