@@ -33,16 +33,16 @@ _(Так как лекции записывались в аудитории, в�
 1. Лекция 7:
     - [Работа с дисбалансированными выборками.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/imbalanced/imbalanced.ipynb)
 
-1. Лекция 9. 
+1. Лекция 9, 10. 
     - [Введение в обучение с подкреплением.](https://github.com/ugapanyuk/courses_current/blob/main/pres/mmo/reinforcement.pdf)
-
+        - [Алгоритм Policy Iteration](https://github.com/ugapanyuk/courses_current/tree/main/code/rl/policy_iteration)
 
 ## Лабораторные работы:
 
 1. [Создание "истории о данных".](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__DATA_STORY)
 1. [Обработка признаков, часть 1.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__FEATURES)
 1. [Обработка признаков, часть 2.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__FEATURES_2)
-1. Условие ЛР4 будет выложено позже.
+1. [Алгоритм Policy Iteration.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_policy_iteration)
 1. Условие ЛР5 будет выложено позже.
 1. Условие ЛР6 будет выложено позже.
 
