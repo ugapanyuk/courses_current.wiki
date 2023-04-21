@@ -35,7 +35,7 @@ _(Так как лекции записывались в аудитории, в�
 
 1. Лекция 9, 10. 
     - [Введение в обучение с подкреплением.](https://github.com/ugapanyuk/courses_current/blob/main/pres/mmo/reinforcement.pdf)
-        - [Алгоритм Policy Iteration](https://github.com/ugapanyuk/courses_current/tree/main/code/rl/policy_iteration)
+        - [Алгоритм Policy Iteration.](https://github.com/ugapanyuk/courses_current/tree/main/code/rl/policy_iteration)
 
 ## Лабораторные работы:
 
