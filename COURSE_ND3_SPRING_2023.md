@@ -54,9 +54,6 @@
 
 1. Функциональное программирование в Python:
     * [Функциональные возможности обработки коллекций.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/fp_collections.ipynb)
-
-    * **Начинаем с параметров функций !!!**
-
     * [Параметры функций. Использование args, и kwargs.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/args_kwargs.ipynb)
     * [Декораторы функций.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/decorators.ipynb)
     * [Итераторы и генераторы.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/iterators_generators.ipynb)
@@ -65,6 +62,9 @@
     * [Новые возможности функционального программирования в Python 3.10.](https://docs.python.org/3.10/whatsnew/3.10.html)
 
 1. Модульное тестирование и фреймворк Flask
+
+    * **Начинаем с модульного тестирования !!!**
+
     * [Введение в модульное тестирование.](https://github.com/ugapanyuk/BKIT_2022/blob/master/pdf/bkit_test.pdf)
     * [Введение в разработку веб-приложений на Python с использованием веб-фреймворка Flask.](https://github.com/ugapanyuk/BKIT_2022/blob/master/pdf/bkit_flask.pdf)
     * [Пример реализации сервиса на Flask.](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/nums)
