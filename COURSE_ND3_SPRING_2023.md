@@ -61,10 +61,54 @@
     * [Работа с файлами в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/files/files.ipynb)
     * [Новые возможности функционального программирования в Python 3.10.](https://docs.python.org/3.10/whatsnew/3.10.html)
 
+**ПРОДОЛЖЕНИЕ !!!**
+
+1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/missing/handling_missing_norm.ipynb)
+
+1. [Метод k-ближайших соседей.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/knn/knn.ipynb)
+
+1. [Оценка качества моделей машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/metrics/metrics.ipynb)
+
+1. [Подбор гиперпараметров модели и кросс-валидация.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/crossval/crossval.ipynb)
+
+1. [Градиентный спуск и линейные модели машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/linear/linear.ipynb)
+
+1. [Метод опорных векторов.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/svm/svm.ipynb)
+
+1. [Деревья решений.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/trees/trees.ipynb)
+
+1. Ансамбли моделей машинного обучения. 
+    - [Бэггинг и случайный лес.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/bagging_forest.ipynb)
+    - [Бустинг.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/boosting.ipynb)
+    - [Cтекинг.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/stacking.ipynb)
+    - [Введение в нейронные сети.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/neural_networks.ipynb)
+    - [Метод группового учета аргументов (МГУА).](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/gmdh.ipynb)
+
+1. [Обучение без учителя.](https://github.com/ugapanyuk/ml_course_2022/blob/main/tmo/pres/tmo_ml_ai.pdf) Методы [кластеризации](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/cluster/cluster.ipynb) и [снижения размерности.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/dims/dims.ipynb)
+
+1. [Введение в рекомендательные системы с использованием методов машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/recom/recom_tmo.ipynb)
+
+1. [Введение в анализ и прогнозирование временных рядов.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/timeseries/timeseries.ipynb)
+
+1. [Методы предобработки и векторизации текстов. Языковые модели.](https://github.com/ugapanyuk/courses_current/blob/main/pres/common/text_pre_vect.pdf)
+    - [Примеры предобработки текста.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/text/preprocess.ipynb)
+    - [Примеры работы с моделью "мешка слов".](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/text/bag_of_words.ipynb)
+    - [Примеры работы с векторными представлениями слов.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/text/embeddings.ipynb)
+
+1. [Наивный байесовский классификатор](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/nb/nb.ipynb)
+
+1. Методы работы с признаками:
+    - [Методы работы с признаками, презентация.](https://github.com/ugapanyuk/courses_current/tree/main/pres/mmo/features.pdf)
+    - [Устранение пропусков в данных.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/missing.ipynb)
+    - [Кодирование категориальных признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/categorical.ipynb)
+    - [Нормализация числовых признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/normalization.ipynb)
+    - [Обработка выбросов.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/outliers.ipynb)
+    - [Масштабирование признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/scaling.ipynb)
+    - [Особенности формирования признаков для данных различных типов.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/features_datatypes.ipynb)
+    - [Отбор признаков (Feature selection).](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/selection.ipynb)
+    - [Работа с дисбалансированными выборками.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/imbalanced/imbalanced.ipynb)
+
 1. Модульное тестирование и фреймворк Flask
-
-    * **Начинаем с модульного тестирования !!!**
-
     * [Введение в модульное тестирование.](https://github.com/ugapanyuk/BKIT_2022/blob/master/pdf/bkit_test.pdf)
     * [Введение в разработку веб-приложений на Python с использованием веб-фреймворка Flask.](https://github.com/ugapanyuk/BKIT_2022/blob/master/pdf/bkit_flask.pdf)
     * [Пример реализации сервиса на Flask.](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/nums)
