@@ -43,7 +43,7 @@ _(Так как лекции записывались в аудитории, в�
 1. [Обработка признаков, часть 1.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__FEATURES)
 1. [Обработка признаков, часть 2.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__FEATURES_2)
 1. [Алгоритм Policy Iteration.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_policy_iteration)
-1. Условие ЛР5 будет выложено позже.
+1. [Обучение на основе временны’х различий.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_TD)
 1. Условие ЛР6 будет выложено позже.
 
 ## Домашнее задание:
