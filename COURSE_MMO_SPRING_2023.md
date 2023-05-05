@@ -33,9 +33,9 @@ _(Так как лекции записывались в аудитории, в�
 1. Лекция 7:
     - [Работа с дисбалансированными выборками.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/imbalanced/imbalanced.ipynb)
 
-1. Лекция 9, 10. 
-    - [Введение в обучение с подкреплением.](https://github.com/ugapanyuk/courses_current/blob/main/pres/mmo/reinforcement.pdf)
-        - [Алгоритм Policy Iteration.](https://github.com/ugapanyuk/courses_current/tree/main/code/rl/policy_iteration)
+1. Лекция 9 и далее. Введение в обучение с подкреплением.
+    - [Презентация.](https://github.com/ugapanyuk/courses_current/blob/main/pres/mmo/reinforcement.pdf)
+    - [Тексты программ.](https://github.com/ugapanyuk/courses_current/tree/main/code/rl/examples)
 
 ## Лабораторные работы:
 
