@@ -34,6 +34,7 @@ _(Так как лекции записывались в аудитории, в�
     - [Работа с дисбалансированными выборками.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/imbalanced/imbalanced.ipynb)
 
 1. Лекция 9 и далее. Введение в обучение с подкреплением.
+    - [Reinforcement Learning Textbook - на русском языке](https://arxiv.org/abs/2201.09746)
     - [Презентация.](https://github.com/ugapanyuk/courses_current/blob/main/pres/mmo/reinforcement.pdf)
     - [Тексты программ.](https://github.com/ugapanyuk/courses_current/tree/main/code/rl/examples)
 
