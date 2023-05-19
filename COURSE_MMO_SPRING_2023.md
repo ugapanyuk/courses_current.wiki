@@ -46,7 +46,11 @@ _(Так как лекции записывались в аудитории, в�
 1. [Алгоритм Policy Iteration.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_policy_iteration)
 1. [Обучение на основе временны’х различий.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_TD)
 1. [Обучение на основе DQN.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_DQN)
-1. Условие дополнительной ЛР будет выложено позже.
+1. [Алгоритмы Actor-Critic.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_PG)
+
+Примечание: из 7 приведенных заданий необходимо реализовать 6. В случае реализации всех 7 заданий одно из заданий может быть:
+- зачтено как домашнее задание по курсу;
+- зачтено как +1 балл к экзаменационной оценке (в случае выполнения домашнего задания по другой теме).
 
 ## Домашнее задание:
 1. [Условия домашнего задания.](https://github.com/ugapanyuk/courses_current/wiki/DZ_MMO)
