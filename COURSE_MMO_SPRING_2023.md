@@ -38,6 +38,8 @@ _(Так как лекции записывались в аудитории, в�
     - [Презентация.](https://github.com/ugapanyuk/courses_current/blob/main/pres/mmo/reinforcement.pdf)
     - [Тексты программ.](https://github.com/ugapanyuk/courses_current/tree/main/code/rl/examples)
 
+1. [Гибридные интеллектуальные информационные системы на основе метаграфового подхода.](https://github.com/ugapanyuk/courses_current/blob/main/pres/mmo/hiis_metagraph_lect_23.pdf)
+
 ## Лабораторные работы:
 
 1. [Создание "истории о данных".](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__DATA_STORY)
