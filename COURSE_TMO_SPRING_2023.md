@@ -46,6 +46,12 @@ _(Так как лекции записывались в аудитории, в�
     - [Введение в нейронные сети.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/neural_networks.ipynb)
     - [Метод группового учета аргументов (МГУА).](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/gmdh.ipynb)
 
+1. Метод группового учёта аргументов (приглашенная лекция).
+    - [Видеозапись доклада.](https://youtu.be/hDExRY8GBo4?list=PL9vFTJYocFHrLVr8zXIyy62i-6T-NQRxT)
+    - [Учебное пособие по МГУА (предварительная версия).](https://bauman-team.github.io/GMDH_book/intro.html)
+    - [Примеры использования библиотеки.](https://nbviewer.org/github/bauman-team/GMDH/blob/master/examples/advanced_example/advanced_example.ipynb)
+
+
 1. Создание веб-приложений для демонстрации моделей машинного обучения. AutoML.
     - [Создание веб-приложений для демонстрации моделей машинного обучения.](https://github.com/ugapanyuk/courses_current/blob/main/pres/common/web_libs_lect.pdf)
         - [Пример для фреймворка streamlit](https://github.com/ugapanyuk/ml_streamlit_example_22)
