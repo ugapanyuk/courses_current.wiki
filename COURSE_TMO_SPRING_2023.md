@@ -2,6 +2,8 @@
 
 ## Весенний семестр 2023 года.
 
+## [**Вопросы для подготовки к экзамену**](https://github.com/ugapanyuk/courses_current/wiki/EXAM_TMO_QUESTIONS_2023)
+
 ## Лекции:
 
 #### Видеотрансляции лекций планируется публиковать [на youtube.](https://www.youtube.com/playlist?list=PL9vFTJYocFHrLVr8zXIyy62i-6T-NQRxT) 
