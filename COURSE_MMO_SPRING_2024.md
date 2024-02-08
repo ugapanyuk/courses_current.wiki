@@ -12,7 +12,7 @@
     * [Наборы данных.](https://github.com/ugapanyuk/courses_current/wiki/DSLIST)
     * [Пример разведочного анализа данных.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/eda/eda_visualization.ipynb)
 
-2. [Искусственный интеллект, анализ данных и машинное обучение.](https://github.com/ugapanyuk/courses_current/blob/main/pres/common/ml_ai.pdf)
+1. [Искусственный интеллект, анализ данных и машинное обучение.](https://github.com/ugapanyuk/courses_current/blob/main/pres/common/ml_ai.pdf)
 
 1. Методы работы с признаками:
     - [Методы работы с признаками, презентация.](https://github.com/ugapanyuk/courses_current/tree/main/pres/mmo/features.pdf)
@@ -24,6 +24,10 @@
     - [Особенности формирования признаков для данных различных типов.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/features_datatypes.ipynb)
     - [Отбор признаков (Feature selection).](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/selection.ipynb)
     - [Работа с дисбалансированными выборками.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/imbalanced/imbalanced.ipynb)
+
+1. Введение в [обучение с подкреплением.](https://ru.wikipedia.org/wiki/Обучение_с_подкреплением)
+
+1. Методы работы с признаками:
 
 ## Лабораторные работы:
 
