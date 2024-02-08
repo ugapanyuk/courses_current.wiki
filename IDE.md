@@ -9,7 +9,7 @@
     * [Расширения Jupyter notebook](https://towardsdatascience.com/jupyter-notebook-extensions-517fa69d2231)
     * [Список расширений](https://jupyter-contrib-nbextensions.readthedocs.io/en/latest/)
     * [Создание слайдов](https://medium.com/@mjspeck/presenting-code-using-jupyter-notebook-slides-a8a3c3b59d67)
-    * [Библиотека RISE](https://rise.readthedocs.io/en/stable/)
+    * [Библиотека RISE](https://rise.readthedocs.io/)
 
 * [Jupyterlab](https://github.com/jupyterlab/jupyterlab)
     * [Расширения Jupyterlab](https://jupyterlab.readthedocs.io/en/stable/user/extensions.html)
