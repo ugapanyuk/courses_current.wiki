@@ -26,5 +26,4 @@
 - [Нетиповой вариант НИРС: Программная платформа обработки метаграфов.](https://github.com/ugapanyuk/courses_current/blob/main/python/pdf/metagraph_project.pdf)
 
 ## Полезные ссылки:
-1. [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/courses_current/wiki/IDE)
 1. [Карта методов scikit-learn.](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
