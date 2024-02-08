@@ -16,4 +16,3 @@
 
 ### Облачные ноутбуки:
 1. https://colab.research.google.com (облачный сервис от Google)
-1. https://datalore.io (облачный сервис от JetBrains)
