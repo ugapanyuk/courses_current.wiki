@@ -7,6 +7,7 @@
 ### Конспекты лекций:
 
 1. Вводная лекция:
+    * [Структура курса.](https://github.com/ugapanyuk/courses_current/tree/main/pres/mmo/mmo.png) 
     * [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/courses_current/wiki/IDE) 
     * [Средства и способы визуализации данных.](https://github.com/ugapanyuk/courses_current/wiki/VISUAL)
     * [Наборы данных.](https://github.com/ugapanyuk/courses_current/wiki/DSLIST)
