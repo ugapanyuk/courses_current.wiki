@@ -26,8 +26,15 @@
     - [Работа с дисбалансированными выборками.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/imbalanced/imbalanced.ipynb)
 
 1. Введение в [обучение с подкреплением.](https://ru.wikipedia.org/wiki/Обучение_с_подкреплением)
+    - [Конспект по обучению с подкреплением (на русском языке).](https://arxiv.org/abs/2201.09746)
+    - [Презентация.](https://github.com/ugapanyuk/courses_current/blob/main/pres/mmo/reinforcement.pdf)
+    - [Тексты программ.](https://github.com/ugapanyuk/courses_current/tree/main/code/rl/examples)
 
 1. Современные модели машинного обучения. [Большие языковые модели.](https://ru.wikipedia.org/wiki/Большая_языковая_модель)
+    - [Методы предобработки и векторизации текстов. Языковые модели.](https://github.com/ugapanyuk/courses_current/blob/main/pres/mmo/mmo_text_pre_vect.pdf)
+    - [Обработка графов знаний с использованием методов машинного обучения.](https://github.com/ugapanyuk/courses_current/blob/main/pres/mmo/mmo_kg.pdf)
+
+1. [Гибридные интеллектуальные информационные системы на основе метаграфового подхода.](https://github.com/ugapanyuk/courses_current/blob/main/pres/mmo/hiis_metagraph_lect_23.pdf)
 
 ## Лабораторные работы:
 
