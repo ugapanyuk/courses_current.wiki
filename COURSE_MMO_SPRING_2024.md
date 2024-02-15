@@ -13,7 +13,7 @@
     * [Наборы данных.](https://github.com/ugapanyuk/courses_current/wiki/DSLIST)
     * [Пример разведочного анализа данных.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/eda/eda_visualization.ipynb)
 
-1. [Искусственный интеллект, анализ данных и машинное обучение.](https://github.com/ugapanyuk/courses_current/blob/main/pres/common/ml_ai.pdf)
+1. [Искусственный интеллект, анализ данных и машинное обучение.](https://github.com/ugapanyuk/courses_current/blob/main/pres/common/ml_ai_concepts.pdf)
 
 1. Методы работы с признаками:
     - [Методы работы с признаками, презентация.](https://github.com/ugapanyuk/courses_current/tree/main/pres/mmo/features.pdf)
