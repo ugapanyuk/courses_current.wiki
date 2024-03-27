@@ -29,6 +29,13 @@
 
 1. [Подбор гиперпараметров модели и кросс-валидация.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/crossval/crossval.ipynb)
 
+1. [Градиентный спуск и линейные модели машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/linear/linear.ipynb)
+
+1. [Метод опорных векторов.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/svm/svm.ipynb)
+
+1. [Деревья решений.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/trees/trees.ipynb)
+
+
 
 ## Лабораторные работы:
 
@@ -37,6 +44,9 @@
 1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO__MISSING)
 
 1. [Подготовка обучающей и тестовой выборки, кросс-валидация и подбор гиперпараметров на примере метода ближайших соседей.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO__KNN)
+
+1. [Линейные модели, SVM и деревья решений.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO_TREES)
+
 
 
 ## Рубежные контроли:
