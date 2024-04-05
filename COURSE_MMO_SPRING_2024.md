@@ -39,9 +39,18 @@
 
 ## Лабораторные работы:
 
+Примечание: из приведенных заданий необходимо реализовать __6__. В случае реализации всех 7 заданий одно из заданий может быть:
+- зачтено как домашнее задание по курсу;
+- зачтено как +1 балл к экзаменационной оценке (в случае выполнения домашнего задания по другой теме).
+
 1. [Создание "истории о данных".](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__DATA_STORY)
 1. [Обработка признаков, часть 1.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__FEATURES)
 1. [Обработка признаков, часть 2.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__FEATURES_2)
+1. [Алгоритм Policy Iteration.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_policy_iteration)
+1. [Обучение на основе временны’х различий.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_TD)
+1. [Обучение на основе DQN.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_DQN)
+1. [Алгоритмы Actor-Critic.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_PG)
+
 
 ## Домашнее задание:
 1. [Условия домашнего задания.](https://github.com/ugapanyuk/courses_current/wiki/DZ_MMO)
