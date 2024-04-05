@@ -56,6 +56,8 @@
 1. [Обучение на основе временны’х различий.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_TD)
 1. [Обучение на основе DQN.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_DQN)
 1. [Алгоритмы Actor-Critic.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_PG)
+1. [Предобработка текста.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__TEXT_PRE)
+1. [Классификация текста.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__TEXT_CLAS)
 
 
 ## Домашнее задание:
