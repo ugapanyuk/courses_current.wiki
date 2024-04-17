@@ -18,7 +18,7 @@
 4. Обучите следующие ансамблевые модели:
     - одну из моделей группы стекинга.
     - модель [многослойного персептрона.](https://scikit-learn.org/stable/modules/neural_networks_supervised.html) По желанию, вместо библиотеки scikit-learn возможно использование библиотек [TensorFlow](https://www.tensorflow.org/), [PyTorch](https://pytorch.org/) или других аналогичных библиотек. 
-    - модель МГУА с использованием библиотеки - https://test.pypi.org/project/gmdh/
+    - метод МГУА с использованием библиотеки - https://test.pypi.org/project/gmdh/
 5. Оцените качество моделей с помощью одной из подходящих для задачи метрик. Сравните качество полученных моделей.
 6. Справочные материалы по МГУА:
     - [Видеозапись доклада.](https://youtu.be/hDExRY8GBo4?list=PL9vFTJYocFHrLVr8zXIyy62i-6T-NQRxT)
