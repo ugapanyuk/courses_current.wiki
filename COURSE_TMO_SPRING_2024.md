@@ -50,7 +50,7 @@
 
 1. [Линейные модели, SVM и деревья решений.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO_TREES)
 
-
+1. [Ансамбли моделей машинного обучения. Часть 1.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO_ENSEMBLES_1)
 
 ## Рубежные контроли:
 1. [Задания для РК №1.](https://github.com/ugapanyuk/courses_current/wiki/TMO_RK_1)
