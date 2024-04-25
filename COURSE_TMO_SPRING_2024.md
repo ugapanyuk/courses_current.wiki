@@ -39,6 +39,19 @@
     - [Бэггинг и случайный лес.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/bagging_forest.ipynb)
     - [Бустинг.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/boosting.ipynb)
 
+1. Ансамбли моделей машинного обучения. Часть 2.
+    - [Cтекинг.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/stacking.ipynb)
+    - [Введение в нейронные сети.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/neural_networks.ipynb)
+    - Метод группового учёта аргументов (МГУА).
+
+        - [МГУА - введение](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/gmdh.ipynb)
+        - [Учебное пособие по МГУА (предварительная версия).](https://bauman-team.github.io/GMDH_book/intro.html)
+        - [Примеры использования библиотеки.](https://nbviewer.org/github/bauman-team/GMDH/blob/master/examples/advanced_example/advanced_example.ipynb)
+        - [Видеозапись доклада (2023 год).](https://youtu.be/hDExRY8GBo4?list=PL9vFTJYocFHrLVr8zXIyy62i-6T-NQRxT)
+
+
+
+
 
 ## Лабораторные работы:
 
@@ -52,9 +65,11 @@
 
 1. [Ансамбли моделей машинного обучения. Часть 1.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO_ENSEMBLES_1)
 
+1. [Ансамбли моделей машинного обучения. Часть 2.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO_ENSEMBLES_2)
+
 ## Рубежные контроли:
 1. [Задания для РК №1.](https://github.com/ugapanyuk/courses_current/wiki/TMO_RK_1)
-1. [Задания для РК №2.](https://github.com/ugapanyuk/courses_current/wiki/TMO_RK_2)
+1. [Задания для РК №2 (пока в работе).](https://github.com/ugapanyuk/courses_current/wiki/TMO_RK_2)
 
 ## НИРС:
 - [Типовое задание на НИРС.](https://github.com/ugapanyuk/courses_current/wiki/TMO_NIRS)
