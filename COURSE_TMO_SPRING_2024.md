@@ -49,6 +49,7 @@
         - [Примеры использования библиотеки.](https://nbviewer.org/github/bauman-team/GMDH/blob/master/examples/advanced_example/advanced_example.ipynb)
         - [Видеозапись доклада (2023 год).](https://youtu.be/hDExRY8GBo4?list=PL9vFTJYocFHrLVr8zXIyy62i-6T-NQRxT)
 
+1. [Введение в анализ и прогнозирование временных рядов.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/timeseries/timeseries.ipynb)
 
 
 
@@ -66,6 +67,13 @@
 1. [Ансамбли моделей машинного обучения. Часть 1.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO_ENSEMBLES_1)
 
 1. [Ансамбли моделей машинного обучения. Часть 2.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO_ENSEMBLES_2)
+
+### Дополнительные лабораторные работы. Выполнение каждого из вариантов дает "+1" балл на экзамене.
+
+1. [Анализ и прогнозирование временного ряда.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO_TIMESERIES)
+
+
+
 
 ## Рубежные контроли:
 1. [Задания для РК №1.](https://github.com/ugapanyuk/courses_current/wiki/TMO_RK_1)
