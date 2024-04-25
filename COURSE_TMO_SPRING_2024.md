@@ -49,16 +49,16 @@
         - [Примеры использования библиотеки.](https://nbviewer.org/github/bauman-team/GMDH/blob/master/examples/advanced_example/advanced_example.ipynb)
         - [Видеозапись доклада (2023 год).](https://youtu.be/hDExRY8GBo4?list=PL9vFTJYocFHrLVr8zXIyy62i-6T-NQRxT)
 
-    - [AutoML](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/automl.ipynb)
+    - [AutoML.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/automl.ipynb)
 
 
 1. [Введение в анализ и прогнозирование временных рядов.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/timeseries/timeseries.ipynb)
 
 1. Создание веб-приложений для демонстрации моделей машинного обучения.
     - [Создание веб-приложений для демонстрации моделей машинного обучения (презентация).](https://github.com/ugapanyuk/courses_current/blob/main/pres/common/web_libs_lect.pdf)
-        - [Пример для фреймворка streamlit](https://github.com/ugapanyuk/ml_streamlit_example_22)
-        - [Пример для фреймворка gradio](https://github.com/ugapanyuk/ml_gradio_example)
-        - [Пример для фреймворка dash](https://github.com/ugapanyuk/ml_dash_example)  
+        - [Пример для фреймворка streamlit.](https://github.com/ugapanyuk/ml_streamlit_example_22)
+        - [Пример для фреймворка gradio.](https://github.com/ugapanyuk/ml_gradio_example)
+        - [Пример для фреймворка dash.](https://github.com/ugapanyuk/ml_dash_example)  
 
 1. Введение в рекомендательные системы.
     - [Примеры работы с моделью "мешка слов".](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/text/bag_of_words.ipynb)
