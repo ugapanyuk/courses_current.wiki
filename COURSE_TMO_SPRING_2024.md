@@ -2,6 +2,8 @@
 
 ## Весенний семестр 2024 года.
 
+## [Вопросы для подготовки к экзамену.](https://github.com/ugapanyuk/courses_current/wiki/EXAM_TMO_QUESTIONS_2024)
+
 ## Лекции:
 
 ### Конспекты лекций:
