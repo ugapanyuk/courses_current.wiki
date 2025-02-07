@@ -18,10 +18,9 @@
 ## Облачные средства на основе ноутбуков:
 
 * https://colab.research.google.com (облачный сервис от Google)
-* https://datalore.io (облачный сервис от JetBrains)
 * [Обзор облачных сервисов](https://machinelearningknowledge.ai/online-jupyter-notebook-cloud-platforms-gpu-no-setup-needed/)
 
-Также возможно использование традиционных IDE для языка Питон, например, PyCharm или Spyder, но использование среды на основе ноутбуков предпочтительнее. [Список IDE для Питона.](https://tproger.ru/translations/python-ide)
+Также возможно использование традиционных IDE для языка Питон, например, PyCharm или Spyder, но использование среды на основе ноутбуков предпочтительнее. 
 
 Некоторые IDE могут быть использованы для написания ноутбуков:
 * https://code.visualstudio.com/docs/datascience/jupyter-notebooks
