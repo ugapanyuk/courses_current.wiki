@@ -2,6 +2,7 @@
 
 ## Весенний семестр 2025 года.
 
+[Обложка программы дисциплины](https://github.com/ugapanyuk/courses_current/blob/main/covers/2025_TMO_cover.pdf)
 
 ## Лекции:
 
