@@ -17,7 +17,8 @@
 1. [Искусственный интеллект, анализ данных и машинное обучение.](https://github.com/ugapanyuk/courses_current/blob/main/pres/common/ml_ai_concepts.pdf)
 
 1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/missing/handling_missing_norm.ipynb)
-    [Обработка пропусков в данных, дополнительные возможности](https://nbviewer.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/missing.ipynb)
+    
+        [Обработка пропусков в данных, дополнительные возможности](https://nbviewer.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/missing.ipynb)
 
 
 1. Библиотеки обработки данных для языка Python:
