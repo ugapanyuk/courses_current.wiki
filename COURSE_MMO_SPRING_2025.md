@@ -39,6 +39,8 @@
 1. [Условия домашнего задания.](https://github.com/ugapanyuk/courses_current/wiki/DZ_MMO)
 
 ## Рубежные контроли:
+1. [Задания для РК №1.](https://github.com/ugapanyuk/courses_current/wiki/MMO_RK_1)
+1. [Задания для РК №2.](https://github.com/ugapanyuk/courses_current/wiki/MMO_RK_2_2024)
 
 ## Полезные ссылки:
 1. [Карта методов scikit-learn.](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
