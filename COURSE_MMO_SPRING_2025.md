@@ -4,6 +4,9 @@
 
 [Обложка программы дисциплины](https://github.com/ugapanyuk/courses_current/blob/main/covers/2025_MMO_cover.pdf)
 
+[Ссылки на репозитории](https://docs.google.com/spreadsheets/d/1sEakjdaZIHx6KzUMb3sZe2vykt5fJ2eFJEYOJa6cJoc/edit?usp=sharing) 
+
+
 ## Лекции:
 
 ### Конспекты лекций:
