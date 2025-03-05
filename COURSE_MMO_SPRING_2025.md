@@ -4,9 +4,6 @@
 
 [Обложка программы дисциплины](https://github.com/ugapanyuk/courses_current/blob/main/covers/2025_MMO_cover.pdf)
 
-[Ссылки на репозитории](https://docs.google.com/spreadsheets/d/1sEakjdaZIHx6KzUMb3sZe2vykt5fJ2eFJEYOJa6cJoc/edit?usp=sharing) 
-
-
 ## Лекции:
 
 ### Конспекты лекций:
@@ -34,6 +31,9 @@
         * [Средства и способы визуализации данных.](https://github.com/ugapanyuk/courses_current/wiki/VISUAL)
         * [Наборы данных.](https://github.com/ugapanyuk/courses_current/wiki/DSLIST)
         * [Пример разведочного анализа данных.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/eda/eda_visualization.ipynb)
+1. [Обработка признаков, часть 1.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__FEATURES)
+1. [Обработка признаков, часть 2.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__FEATURES_2)
+
 
 ## Домашнее задание:
 1. [Условия домашнего задания.](https://github.com/ugapanyuk/courses_current/wiki/DZ_MMO)
