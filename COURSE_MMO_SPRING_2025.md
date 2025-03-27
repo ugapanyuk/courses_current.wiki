@@ -21,6 +21,7 @@
     - [Отбор признаков (Feature selection).](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/selection.ipynb)
     - [Работа с дисбалансированными выборками.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/imbalanced/imbalanced.ipynb)
 
+1. [Введение в рекомендательные системы с использованием методов машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/recom/recom_tmo.ipynb)
 
 
 ## Лабораторные работы:
