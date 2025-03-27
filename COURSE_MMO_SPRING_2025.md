@@ -53,10 +53,11 @@
         * [Пример разведочного анализа данных.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/eda/eda_visualization.ipynb)
 1. [Обработка признаков, часть 1.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__FEATURES)
 1. [Обработка признаков, часть 2.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__FEATURES_2)
-1. [Алгоритм Policy Iteration.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_policy_iteration)
-1. [Обучение на основе временны’х различий.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_TD)
-1. [Обучение на основе DQN.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_DQN)
-1. [Алгоритмы Actor-Critic.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_PG)
+1. Выполните одну из следующих работ по реализации алгоритмов обучения с подкреплением. Выполнение дополнительных работ дает +1 балл за экзамен.
+    * [Алгоритм Policy Iteration.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_policy_iteration)
+    * [Обучение на основе временны’х различий.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_TD)
+    * [Обучение на основе DQN.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_DQN)
+    * [Алгоритмы Actor-Critic.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_PG)
 1. [Предобработка текста.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__TEXT_PRE)
 1. [Классификация текста.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__TEXT_CLAS)
 
