@@ -23,6 +23,25 @@
 
 1. [Введение в рекомендательные системы с использованием методов машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/recom/recom_tmo.ipynb)
 
+1. Введение в [обучение с подкреплением.](https://ru.wikipedia.org/wiki/Обучение_с_подкреплением)
+    - [Конспект по обучению с подкреплением (на русском языке).](https://arxiv.org/abs/2201.09746)
+    - [Презентация.](https://github.com/ugapanyuk/courses_current/blob/main/pres/mmo/reinforcement.pdf)
+    - [Тексты программ.](https://github.com/ugapanyuk/courses_current/tree/main/code/rl/examples)
+
+1. Современные модели машинного обучения. [Большие языковые модели.](https://ru.wikipedia.org/wiki/Большая_языковая_модель)
+    - [Введение в обработку текстов и графов знаний.](https://github.com/ugapanyuk/ml_course_2022/blob/main/mmo/pres/text_intro/mmo_text_intro.pdf)
+    - [Методы предобработки и векторизации текстов. Языковые модели.](https://github.com/ugapanyuk/courses_current/blob/main/pres/mmo/mmo_text_pre_vect.pdf)
+
+        * [Примеры предобработки текста.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/text/preprocess.ipynb)
+        * [Примеры работы с моделью "мешка слов".](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/text/bag_of_words.ipynb)
+        * [Примеры работы с векторными представлениями слов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/text/embeddings.ipynb)
+
+    - [Обработка графов знаний с использованием методов машинного обучения.](https://github.com/ugapanyuk/courses_current/blob/main/pres/mmo/mmo_kg.pdf)
+
+1. [Гибридные интеллектуальные информационные системы на основе метаграфового подхода.](https://github.com/ugapanyuk/courses_current/blob/main/pres/mmo/hiis_metagraph_lect_23.pdf)
+
+
+
 
 ## Лабораторные работы:
 
@@ -34,7 +53,12 @@
         * [Пример разведочного анализа данных.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/eda/eda_visualization.ipynb)
 1. [Обработка признаков, часть 1.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__FEATURES)
 1. [Обработка признаков, часть 2.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__FEATURES_2)
-
+1. [Алгоритм Policy Iteration.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_policy_iteration)
+1. [Обучение на основе временны’х различий.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_TD)
+1. [Обучение на основе DQN.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_DQN)
+1. [Алгоритмы Actor-Critic.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_PG)
+1. [Предобработка текста.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__TEXT_PRE)
+1. [Классификация текста.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__TEXT_CLAS)
 
 ## Домашнее задание:
 1. [Условия домашнего задания.](https://github.com/ugapanyuk/courses_current/wiki/DZ_MMO)
