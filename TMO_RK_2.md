@@ -29,7 +29,7 @@
 1. https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_wine.html#sklearn.datasets.load_wine
 1. https://www.kaggle.com/datasets/altavish/boston-housing-dataset
 1. https://www.kaggle.com/carlolepelaars/toy-dataset
-1. https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset
+1. https://www.kaggle.com/datasets/khushikyad001/world-happiness-report
 1. https://www.kaggle.com/mohansacharya/graduate-admissions (файл Admission_Predict.csv)
 1. https://www.kaggle.com/mohansacharya/graduate-admissions (файл Admission_Predict_Ver1.1.csv)
 1. https://www.kaggle.com/lava18/google-play-store-apps
@@ -44,11 +44,11 @@
 1. https://www.kaggle.com/mathan/fifa-2018-match-statistics
 1. https://www.kaggle.com/datasets/agrafintech/world-happiness-index-and-inflation-dataset
 1. https://www.kaggle.com/arindam235/startup-investments-crunchbase
-1. https://www.kaggle.com/fmejia21/trump-impeachment-polls
+1. https://www.kaggle.com/datasets/nasa/kepler-exoplanet-search-results
 1. https://www.kaggle.com/oreojam/formula-e-world-championship-race-results
 1. https://www.kaggle.com/atmcfarland/historical-us-president-physical-data-more
 1. https://www.kaggle.com/ajaypalsinghlo/world-happiness-report-2021
-1. https://www.kaggle.com/datasets/kamilpytlak/personal-key-indicators-of-heart-disease
+1. https://www.kaggle.com/datasets/mahmoudelhemaly/students-grading-dataset
 1. https://www.kaggle.com/prachi13/customer-analytics
 1. https://www.kaggle.com/brsdincer/star-type-classification
 1. https://www.kaggle.com/fedesoriano/company-bankruptcy-prediction
@@ -57,3 +57,13 @@
 1. https://www.kaggle.com/paytonfisher/sp-500-companies-with-financial-information
 1. https://www.kaggle.com/kmldas/loan-default-prediction
 1. https://www.kaggle.com/rashikrahmanpritom/disney-movies-19372016-total-gross
+1. https://www.kaggle.com/datasets/shohinurpervezshohan/freelancer-earnings-and-job-trends
+1. https://www.kaggle.com/datasets/samithsachidanandan/the-global-ai-ml-data-science-salary-for-2025
+1. https://www.kaggle.com/datasets/amanrajput16/olympics-medal-list-1896-2024
+1. https://www.kaggle.com/datasets/vinothkannaece/sales-dataset
+1. https://www.kaggle.com/datasets/amrmaree/student-performance-prediction
+1. https://www.kaggle.com/datasets/adilshamim8/temperature
+1. https://www.kaggle.com/datasets/halaturkialotaibi/coffee-bean-sales-dataset
+1. https://www.kaggle.com/datasets/samayashar/stock-market-simulation-dataset
+1. https://www.kaggle.com/datasets/adilshamim8/student-performance-and-learning-style
+1. https://www.kaggle.com/datasets/samayashar/large-language-models-comparison-dataset
