@@ -58,6 +58,7 @@
     * [Обучение на основе временны’х различий.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_TD)
     * [Обучение на основе DQN.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_DQN)
     * [Алгоритмы Actor-Critic.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_PG)
+    * Вместо лабораторной работы по обучению с подкреплением Вы можете выполнить любое задание, связанное с обработкой данных Вашей магистерской работы.
 1. [Предобработка текста.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__TEXT_PRE)
 1. [Классификация текста.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__TEXT_CLAS)
 
