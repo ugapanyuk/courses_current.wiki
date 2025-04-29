@@ -4,6 +4,10 @@
 
 [Обложка программы дисциплины](https://github.com/ugapanyuk/courses_current/blob/main/covers/2025_TMO_cover.pdf)
 
+## Экзамен:
+
+### [Вопросы для подготовки к экзамену.](https://github.com/ugapanyuk/courses_current/wiki/EXAM_TMO_QUESTIONS_2025)
+
 ## Лекции:
 
 ### Конспекты лекций:
