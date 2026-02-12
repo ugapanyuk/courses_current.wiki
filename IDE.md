@@ -6,9 +6,9 @@
 Включает следующие проекты:
 
 * [Jupyter notebook](https://jupyter.org)
-    * [Расширения Jupyter notebook](https://towardsdatascience.com/jupyter-notebook-extensions-517fa69d2231)
+    * [Расширения Jupyter notebook](https://habr.com/ru/articles/542870/)
     * [Список расширений](https://jupyter-contrib-nbextensions.readthedocs.io/en/latest/)
-    * [Создание слайдов](https://medium.com/@mjspeck/presenting-code-using-jupyter-notebook-slides-a8a3c3b59d67)
+    * [Создание слайдов](https://www.geeksforgeeks.org/python/creating-interactive-slideshows-in-jupyter-notebooks/)
     * [Библиотека RISE](https://rise.readthedocs.io/)
 
 * [Jupyterlab](https://github.com/jupyterlab/jupyterlab)
@@ -18,7 +18,6 @@
 ## Облачные средства на основе ноутбуков:
 
 * https://colab.research.google.com (облачный сервис от Google)
-* [Обзор облачных сервисов](https://machinelearningknowledge.ai/online-jupyter-notebook-cloud-platforms-gpu-no-setup-needed/)
 
 Также возможно использование традиционных IDE для языка Питон, например, PyCharm или Spyder, но использование среды на основе ноутбуков предпочтительнее. 
 
