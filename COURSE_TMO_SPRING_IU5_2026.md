@@ -12,18 +12,17 @@
     * [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/courses_current/wiki/IDE) 
     * [Средства и способы визуализации данных.](https://github.com/ugapanyuk/courses_current/wiki/VISUAL)
     * [Наборы данных.](https://github.com/ugapanyuk/courses_current/wiki/DSLIST)
-    * [Пример разведочного анализа данных.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/eda/eda_visualization.ipynb)
+    * [Пример разведочного анализа данных.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/eda/eda_visualization.ipynb) и [версия в репозитории](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/eda/eda_visualization.ipynb) 
 
-1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/missing/handling_missing_norm.ipynb)
+1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/missing/handling_missing_norm.ipynb) и [версия в репозитории](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/missing/handling_missing_norm.ipynb) 
     
-    * [Обработка пропусков в данных, дополнительные возможности](https://nbviewer.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/missing.ipynb)
+    * [Обработка пропусков в данных, дополнительные возможности](https://nbviewer.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/missing.ipynb) и [версия в репозитории](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/features/missing.ipynb)
 
 1. Библиотеки обработки данных для языка Python:
     * [Презентация.](https://github.com/ugapanyuk/courses_current/blob/main/pres/tmo/data_libs_lect.pdf)
-    * [Введение в библиотеку Numpy.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/pandas/numpy_tutorial.ipynb)
-    * [Введение в библиотеку SciPy.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/pandas/scipy_tutorial.ipynb)
-    * [Введение в библиотеку Pandas.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/pandas/pandas_tutorial.ipynb)
-    * [Введение в библиотеку PandaSQL.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/pandas/pandasql_tutorial.ipynb)
+    * [Введение в библиотеку Numpy.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/pandas/numpy_tutorial.ipynb) и [версия в репозитории](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/pandas/numpy_tutorial.ipynb)
+    * [Введение в библиотеку SciPy.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/pandas/scipy_tutorial.ipynb) и [версия в репозитории](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/pandas/scipy_tutorial.ipynb)
+    * [Введение в библиотеку Pandas.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/pandas/pandas_tutorial.ipynb) и [версия в репозитории](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/pandas/pandas_tutorial.ipynb)
 
 ## Лабораторные работы:
 
@@ -37,7 +36,7 @@
 
 ## НИРС:
 - [Типовое задание на НИРС.](https://github.com/ugapanyuk/courses_current/wiki/TMO_NIRS)
-    - [Опорный пример для выполнения типового НИРС.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ml_project_example/project_classification_regression.ipynb)
+    - [Опорный пример для выполнения типового НИРС.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ml_project_example/project_classification_regression.ipynb) и [версия в репозитории](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/ml_project_example/project_classification_regression.ipynb)
 - Нетиповые варианты НИРС
 
 ## Полезные ссылки:
