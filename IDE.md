@@ -25,9 +25,6 @@
 * https://code.visualstudio.com/docs/datascience/jupyter-notebooks
 * https://www.jetbrains.com/ru-ru/dataspell/
 
-Для больших проектов используют технику, которая комбинирует классы и функции Питона и код в ноутбуках:
-https://blog.godatadriven.com/write-less-terrible-notebook-code 
-
 ### Библиотека cookiecutter
 Библиотека cookiecutter позволяет создавать шаблоны проектов, предназначенных для анализа данных:
 https://drivendata.github.io/cookiecutter-data-science/
