@@ -12,7 +12,7 @@
     * [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/courses_current/wiki/IDE) 
     * [Средства и способы визуализации данных.](https://github.com/ugapanyuk/courses_current/wiki/VISUAL)
     * [Наборы данных.](https://github.com/ugapanyuk/courses_current/wiki/DSLIST)
-    * [Пример разведочного анализа данных.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/eda/eda_visualization.ipynb) и [версия в репозитории](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/eda/eda_visualization.ipynb) 
+    * [Пример разведочного анализа данных](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/eda/eda_visualization.ipynb) и [версия в репозитории.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/eda/eda_visualization.ipynb) 
 
 1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/missing/handling_missing_norm.ipynb) и [версия в репозитории.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/missing/handling_missing_norm.ipynb) 
     
