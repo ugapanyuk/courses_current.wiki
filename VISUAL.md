@@ -9,7 +9,6 @@
 * [Seaborn](https://seaborn.pydata.org/examples/index.html)
 * [Plotly](https://plot.ly/python/)
 * [Graphviz](https://graphviz.readthedocs.io/en/stable/)
-* [Bokeh](https://docs.bokeh.org/en/latest/)
 * [Altair](https://altair-viz.github.io/)
 * [Holoviz](https://holoviz.org/)
 
