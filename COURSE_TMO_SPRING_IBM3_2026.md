@@ -35,7 +35,7 @@
 1. [Задания для РК №2.](https://github.com/ugapanyuk/courses_current/wiki/TMO_RK_2)
 
 ## Дополнительное задание к экзамену:
-- [Описание задания.](https://github.com/ugapanyuk/courses_current/wiki/TMO_NIRS)
+- [Описание задания.](https://github.com/ugapanyuk/courses_current/wiki/IBM3_DOP)
     - [Опорный пример для выполнения задания](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ml_project_example/project_classification_regression.ipynb) и [версия в репозитории.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/ml_project_example/project_classification_regression.ipynb)
 
 ## Полезные ссылки:
