@@ -5,5 +5,5 @@ https://scikit-learn.org/stable/datasets.html
 
 ## Датасеты для скачивания
 * https://www.kaggle.com/datasets 
-* https://infogram.com/blog/free-data-sources/ 
+* https://github.com/bytewax/awesome-public-real-time-datasets
 
