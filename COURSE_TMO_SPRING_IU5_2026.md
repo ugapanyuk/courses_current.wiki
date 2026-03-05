@@ -44,6 +44,8 @@
 
 1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO__MISSING)
 
+1. [Подготовка обучающей и тестовой выборки, кросс-валидация и подбор гиперпараметров на примере метода ближайших соседей.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO__KNN)
+
 ## Рубежные контроли:
 1. [Задания для РК №1.](https://github.com/ugapanyuk/courses_current/wiki/TMO_RK_1)
 1. [Задания для РК №2.](https://github.com/ugapanyuk/courses_current/wiki/TMO_RK_2)
