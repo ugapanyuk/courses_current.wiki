@@ -24,6 +24,18 @@
     * [Введение в библиотеку SciPy](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/pandas/scipy_tutorial.ipynb) и [версия в репозитории.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/pandas/scipy_tutorial.ipynb)
     * [Введение в библиотеку Pandas](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/pandas/pandas_tutorial.ipynb) и [версия в репозитории.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/pandas/pandas_tutorial.ipynb)
 
+1. [Метод k-ближайших соседей](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/knn/knn.ipynb) и [версия в репозитории.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/knn/knn.ipynb)
+
+1. [Оценка качества моделей машинного обучения](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/metrics/metrics.ipynb) и [версия в репозитории.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/metrics/metrics.ipynb)
+
+1. [Подбор гиперпараметров модели и кросс-валидация](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/crossval/crossval.ipynb) и [версия в репозитории.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/crossval/crossval.ipynb)
+
+1. [Градиентный спуск и линейные модели машинного обучения](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/linear/linear.ipynb) и [версия в репозитории.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/linear/linear.ipynb)
+
+1. [Метод опорных векторов](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/svm/svm.ipynb) и [версия в репозитории.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/svm/svm.ipynb)
+
+
+
 ## Лабораторные работы:
 
 1. [Разведочный анализ данных. Исследование и визуализация данных.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO__EDA_VISUALIZATION)
