@@ -19,11 +19,19 @@
     - [Отбор признаков (Feature selection).](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/features/selection.ipynb)
     - [Работа с дисбалансированными выборками.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/imbalanced/imbalanced.ipynb)
 
+1. Методы оптимизации:
+    - [Лекция 1.](https://github.com/ugapanyuk/courses_current/blob/main/opt/opt_lect_1.pdf)
+    - [Лекция 2.](https://github.com/ugapanyuk/courses_current/blob/main/opt/opt_lect_2.pdf)
+    - [Лекция 3.](https://github.com/ugapanyuk/courses_current/blob/main/opt/opt_lect_3.pdf)
+    - [Лекция 4.](https://github.com/ugapanyuk/courses_current/blob/main/opt/opt_lect_4.pdf)
+
 
 ## Лабораторные работы:
 
 1. [Обработка признаков, часть 1.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__FEATURES)
 1. [Обработка признаков, часть 2.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__FEATURES_2)
+1. [Методы оптимизации: Методы многомерного поиска.](https://github.com/ugapanyuk/courses_current/blob/main/opt/opt_lab_3.pdf)
+1. [Методы оптимизации: Методы поиска условного экстремума.](https://github.com/ugapanyuk/courses_current/blob/main/opt/opt_lab_4.pdf)
 
 ## Домашнее задание:
 1. [Условия домашнего задания.](https://github.com/ugapanyuk/courses_current/wiki/DZ_MMO)
