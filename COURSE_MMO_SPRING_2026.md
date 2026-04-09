@@ -32,6 +32,9 @@
 1. [Обработка признаков, часть 2.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__FEATURES_2)
 1. [Методы оптимизации: Методы многомерного поиска.](https://github.com/ugapanyuk/courses_current/blob/main/opt/opt_lab_3.pdf)
 1. [Методы оптимизации: Методы поиска условного экстремума.](https://github.com/ugapanyuk/courses_current/blob/main/opt/opt_lab_4.pdf)
+    - [Второй вариант лабораторной работы. Необходимые и достаточные условия существования условного экстремума.](https://github.com/ugapanyuk/courses_current/blob/main/opt/opt_lab_4_2.pdf)
+    - [Третий вариант лабораторной работы. Решение задач многоэкстремальной оптимизации.](https://github.com/ugapanyuk/courses_current/blob/main/opt/opt_lab_4_3.pdf)
+    - По лабораторной работе 4 Вы можете делать основной вариант или один из двух вспомогательных. Если Вы выполняете два варианта 4 лабораторной работы, то это защитывается за +1 балл на распределенном экзамене.
 
 ## Домашнее задание:
 1. [Условия домашнего задания.](https://github.com/ugapanyuk/courses_current/wiki/DZ_MMO)
