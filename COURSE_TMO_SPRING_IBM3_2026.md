@@ -36,6 +36,14 @@
 
 1. [Метод опорных векторов](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/svm/svm.ipynb) и [версия в репозитории.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/svm/svm.ipynb)
 
+1. [Деревья решений.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/trees/trees.ipynb) и [версия в репозитории.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/trees/trees.ipynb)
+
+1. Ансамбли моделей машинного обучения. Часть 1.
+    - [Бэггинг и случайный лес.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/bagging_forest.ipynb) и [версия в репозитории.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/ensembles/bagging_forest.ipynb) 
+    - [Бустинг.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/boosting.ipynb) и [версия в репозитории.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/ensembles/boosting.ipynb)
+
+
+
 
 ## Лабораторные работы:
 
@@ -46,7 +54,7 @@
 1. [Подготовка обучающей и тестовой выборки, кросс-валидация и подбор гиперпараметров на примере метода ближайших соседей.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO__KNN)
 
 ## Рубежные контроли:
-1. [Задания для РК №1.](https://github.com/ugapanyuk/courses_current/wiki/TMO_RK_1)
+1. [Задания для РК №1.](https://github.com/ugapanyuk/courses_current/wiki/TMO_RK_1_IBM)
 1. [Задания для РК №2.](https://github.com/ugapanyuk/courses_current/wiki/TMO_RK_2)
 
 ## Дополнительное задание к экзамену:
