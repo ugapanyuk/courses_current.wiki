@@ -18,7 +18,7 @@
 4. Обучите следующие ансамблевые модели:
     - одну из моделей группы стекинга.
     - модель [многослойного персептрона.](https://scikit-learn.org/stable/modules/neural_networks_supervised.html) По желанию, вместо библиотеки scikit-learn возможно использование библиотек [TensorFlow](https://www.tensorflow.org/), [PyTorch](https://pytorch.org/) или других аналогичных библиотек. 
-    - двумя методами на выбор из семейства МГУА (один из линейных методов [COMBI](https://bauman-team.github.io/GMDH_book/combi.html) / [MULTI](https://bauman-team.github.io/GMDH_book/multi.html) + один из нелинейных методов [MIA](https://bauman-team.github.io/GMDH_book/mia.html) / [RIA](https://bauman-team.github.io/GMDH_book/ria.html)) с использованием библиотеки [gmdh](https://pypi.org/project/gmdh/).
+    - (дополнительно) двумя методами на выбор из семейства МГУА (один из линейных методов [COMBI](https://bauman-team.github.io/GMDH_book/combi.html) / [MULTI](https://bauman-team.github.io/GMDH_book/multi.html) + один из нелинейных методов [MIA](https://bauman-team.github.io/GMDH_book/mia.html) / [RIA](https://bauman-team.github.io/GMDH_book/ria.html)) с использованием библиотеки [gmdh](https://pypi.org/project/gmdh/).
     - **В настоящее время библиотека МГУА не позволяет решать задачу классификации !!!**
 
 5. Оцените качество моделей с помощью одной из подходящих для задачи метрик. Сравните качество полученных моделей.
