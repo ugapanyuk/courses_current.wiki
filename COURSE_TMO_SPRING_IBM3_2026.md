@@ -41,16 +41,16 @@
 1. Ансамбли моделей машинного обучения. 
     - [Бэггинг и случайный лес.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/bagging_forest.ipynb) и [версия в репозитории.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/ensembles/bagging_forest.ipynb) 
     - [Бустинг.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/boosting.ipynb) и [версия в репозитории.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/ensembles/boosting.ipynb)
-    - [Cтекинг.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/stacking.ipynb)
-    - [Введение в нейронные сети.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/neural_networks.ipynb)
+    - [Cтекинг.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/stacking.ipynb) и [версия в репозитории.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/ensembles/stacking.ipynb)
+    - [Введение в нейронные сети.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/neural_networks.ipynb) и [версия в репозитории.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/ensembles/neural_networks.ipynb)
     - Метод группового учёта аргументов (МГУА).
 
-        - [МГУА - введение](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/gmdh.ipynb)
+        - [МГУА - введение](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/gmdh.ipynb) и [версия в репозитории.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/ensembles/gmdh.ipynb)
         - [Учебное пособие по МГУА (предварительная версия).](https://bauman-team.github.io/GMDH_book/intro.html)
-        - [Примеры использования библиотеки.](https://nbviewer.org/github/bauman-team/GMDH/blob/master/examples/advanced_example/advanced_example.ipynb)
+        - [Примеры использования библиотеки.](https://nbviewer.org/github/bauman-team/GMDH/blob/master/examples/advanced_example/advanced_example.ipynb) и [версия в репозитории.](https://bauman-team.github.io/GMDH/blob/master/examples/advanced_example/advanced_example.ipynb)
         - [Видеозапись доклада (2023 год).](https://youtu.be/hDExRY8GBo4?list=PL9vFTJYocFHrLVr8zXIyy62i-6T-NQRxT)
 
-    - [AutoML.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/automl.ipynb)
+    - [AutoML.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ensembles/automl.ipynb) и [версия в репозитории.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/ensembles/automl.ipynb)
 
 
 
