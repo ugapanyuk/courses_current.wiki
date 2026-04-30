@@ -34,6 +34,8 @@
 
 ## Лабораторные работы:
 
+### В рамках курса необходимо выполнить 6 лабораторных работ (на выбор). Каждая следующая защитывается за +1 балл на экзамене.
+
 1. [Обработка признаков, часть 1.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__FEATURES)
 1. [Обработка признаков, часть 2.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__FEATURES_2)
 1. [Методы оптимизации: Методы многомерного поиска.](https://github.com/ugapanyuk/courses_current/blob/main/opt/opt_lab_3.pdf)
