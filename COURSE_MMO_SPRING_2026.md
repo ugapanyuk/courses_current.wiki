@@ -25,6 +25,12 @@
     - [Лекция 3.](https://github.com/ugapanyuk/courses_current/blob/main/opt/opt_lect_3.pdf)
     - [Лекция 4.](https://github.com/ugapanyuk/courses_current/blob/main/opt/opt_lect_4.pdf)
 
+1. Введение в [обучение с подкреплением.](https://ru.wikipedia.org/wiki/Обучение_с_подкреплением)
+    - [Конспект по обучению с подкреплением (на русском языке).](https://arxiv.org/abs/2201.09746)
+    - [Презентация.](https://github.com/ugapanyuk/courses_current/blob/main/pres/mmo/reinforcement.pdf)
+    - [Тексты программ.](https://github.com/ugapanyuk/courses_current/tree/main/code/rl/examples)
+
+
 
 ## Лабораторные работы:
 
@@ -35,6 +41,13 @@
     - [Второй вариант лабораторной работы. Необходимые и достаточные условия существования условного экстремума.](https://github.com/ugapanyuk/courses_current/blob/main/opt/opt_lab_4_2.pdf)
     - [Третий вариант лабораторной работы. Решение задач многоэкстремальной оптимизации.](https://github.com/ugapanyuk/courses_current/blob/main/opt/opt_lab_4_3.pdf)
     - По лабораторной работе 4 Вы можете делать основной вариант или один из двух вспомогательных. Если Вы выполняете два варианта 4 лабораторной работы, то это защитывается за +1 балл на распределенном экзамене.
+
+1. Возможные варианты лабораторных работ по обучению с подкреплением:
+    - [Алгоритм Policy Iteration.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_policy_iteration)
+    - [Обучение на основе временны’х различий.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_TD)
+    - [Обучение на основе DQN.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_DQN)
+    - [Алгоритмы Actor-Critic.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_PG)
+
 
 ## Домашнее задание:
 1. [Условия домашнего задания.](https://github.com/ugapanyuk/courses_current/wiki/DZ_MMO)
