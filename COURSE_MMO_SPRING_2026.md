@@ -57,6 +57,7 @@
 ## Рубежные контроли:
 1. [Задания для РК №1.](https://github.com/ugapanyuk/courses_current/wiki/MMO_RK_1)
 1. Задания для РК №2.
+    - [Архив для выполнения задания РК №2.](https://github.com/ugapanyuk/courses_current/blob/main/pres/concept_map_task.zip)
 
 ## Полезные ссылки:
 1. [Карта методов scikit-learn.](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
