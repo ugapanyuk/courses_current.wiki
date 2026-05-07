@@ -98,6 +98,8 @@
 ## Рубежные контроли:
 1. [Задания для РК №1.](https://github.com/ugapanyuk/courses_current/wiki/TMO_RK_1_IBM)
 1. Задания для РК №2.
+    - [Архив для выполнения задания РК №2.](https://github.com/ugapanyuk/courses_current/blob/main/pres/concept_map_task.zip)
+
 
 ## Дополнительное задание к экзамену:
 - [Описание задания.](https://github.com/ugapanyuk/courses_current/wiki/IBM3_DOP)
