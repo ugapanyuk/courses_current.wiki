@@ -101,6 +101,8 @@
 ## Рубежные контроли:
 1. [Задания для РК №1.](https://github.com/ugapanyuk/courses_current/wiki/TMO_RK_1)
 1. Задания для РК №2.
+    - [Архив для выполнения задания РК №2.](https://github.com/ugapanyuk/courses_current/blob/main/pres/concept_map_task.zip)
+
 
 ## НИРС:
 - [Типовое задание на НИРС.](https://github.com/ugapanyuk/courses_current/wiki/TMO_NIRS)
