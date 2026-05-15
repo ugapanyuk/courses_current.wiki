@@ -30,6 +30,15 @@
     - [Презентация.](https://github.com/ugapanyuk/courses_current/blob/main/pres/mmo/reinforcement.pdf)
     - [Тексты программ.](https://github.com/ugapanyuk/courses_current/tree/main/code/rl/examples)
 
+1. [Большие языковые модели](https://ru.wikipedia.org/wiki/Большая_языковая_модель) и их использование.
+    - [Введение в обработку текстов и графов знаний.](https://github.com/ugapanyuk/ml_course_2022/blob/main/mmo/pres/text_intro/mmo_text_intro.pdf)
+    - [Методы предобработки и векторизации текстов. Языковые модели.](https://github.com/ugapanyuk/courses_current/blob/main/pres/mmo/mmo_text_pre_vect.pdf)
+
+        * [Примеры предобработки текста.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/text/preprocess.ipynb)
+        * [Примеры работы с моделью "мешка слов".](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/text/bag_of_words.ipynb)
+        * [Примеры работы с векторными представлениями слов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/text/embeddings.ipynb)
+
+    - [Обработка графов знаний с использованием методов машинного обучения.](https://github.com/ugapanyuk/courses_current/blob/main/pres/mmo/mmo_kg.pdf)
 
 
 ## Лабораторные работы:
@@ -49,6 +58,8 @@
     - [Обучение на основе временны’х различий.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_TD)
     - [Обучение на основе DQN.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_DQN)
     - [Алгоритмы Actor-Critic.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO_RL_PG)
+
+1. [Предобработка и классификация текста.](https://github.com/ugapanyuk/courses_current/wiki/LAB_MMO__TEXT_PRE_CLAS)
 
 
 ## Домашнее задание:
