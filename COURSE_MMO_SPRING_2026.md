@@ -34,9 +34,9 @@
     - [Введение в обработку текстов и графов знаний.](https://github.com/ugapanyuk/ml_course_2022/blob/main/mmo/pres/text_intro/mmo_text_intro.pdf)
     - [Методы предобработки и векторизации текстов. Языковые модели.](https://github.com/ugapanyuk/courses_current/blob/main/pres/mmo/mmo_text_pre_vect.pdf)
 
-        * [Примеры предобработки текста.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/text/preprocess.ipynb)
-        * [Примеры работы с моделью "мешка слов".](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/text/bag_of_words.ipynb)
-        * [Примеры работы с векторными представлениями слов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/text/embeddings.ipynb)
+        * [Примеры предобработки текста.](https://github.com/ugapanyuk/ml_course_2022/blob/main/common/notebooks/text/preprocess.ipynb)
+        * [Примеры работы с моделью "мешка слов".](https://github.com/ugapanyuk/ml_course_2022/blob/main/common/notebooks/text/bag_of_words.ipynb)
+        * [Примеры работы с векторными представлениями слов.](https://github.com/ugapanyuk/ml_course_2022/blob/main/common/notebooks/text/embeddings.ipynb)
 
     - [Обработка графов знаний с использованием методов машинного обучения.](https://github.com/ugapanyuk/courses_current/blob/main/pres/mmo/mmo_kg.pdf)
 
