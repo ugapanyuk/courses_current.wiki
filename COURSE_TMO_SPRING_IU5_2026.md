@@ -2,6 +2,10 @@
 
 ## Весенний семестр 2026 года.
 
+## Экзамен:
+
+### [Вопросы для подготовки к экзамену.](https://github.com/ugapanyuk/courses_current/wiki/EXAM_TMO_QUESTIONS_2026)
+
 - [Обложка программы дисциплины.](https://github.com/ugapanyuk/courses_current/blob/main/covers/2026_tmo_cover.pdf)
 
 ## Лекции:
